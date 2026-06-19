@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý sinh viên</title>
+</head>
+<body>
+  <h1>Quản lý sinh viên</h1>
+
+  <div>
+    <label>Tên: <input id="nameInput" type="text" placeholder="Nhập tên sinh viên"></label><br>
+    <label>Tuổi: <input id="ageInput" type="number" min="1" placeholder="Nhập tuổi"></label><br>
+    <label>MSSV: <input id="classInput" type="text" placeholder="Nhập lớp"></label><br>
+    <button id="saveButton" type="button">Thêm</button><br>
+    <button id="resetButton" type="button">Hủy</button>
+  </div>
+
+  <div style="margin-top: 16px;">
+    <label>Tìm kiếm: <input id="searchInput" type="text" placeholder="Tìm theo tên"></label>
+    <button id="sortButton" type="button">Sắp xếp</button>
+  </div>
+
+  <table id="studentTable" border="1" cellpadding="6" cellspacing="0" style="margin-top: 16px; width: 100%; max-width: 700px;">
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Tên</th>
+        <th>Tuổi</th>
+        <th>MSSV</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="function.js"></script>
+</body>
+</html>
+
